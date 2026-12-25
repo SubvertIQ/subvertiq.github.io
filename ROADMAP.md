@@ -4,7 +4,7 @@
 
 ### Integrate Web3Forms, i.e., lead(s) capture
 
-### Create SubvertIQ blog post(s) based on enterprise marketing strategy
+### Create SubvertIQ blog post(s)
 
 ### Implement blog section based on Jekyll on GitHub Pages
 
